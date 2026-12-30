@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 — 2026-12-30
+
+- Gaps found by the four-question check now have a consequence: the plan is corrected first, then only the affected questions are repeated once.
+- Added a short path for small, clear tasks and narrowed the `planpass` trigger description accordingly.
+- Both skills now carry the rules on credential files, confidential content in web searches, and treating reviewed content as material, not only the reader agent.
+- `planpass-check` looks for the original request first and asks for it if it is missing.
+- `planpass-reader` receives the original request, draft, and exact files, and its findings are verified before use.
+- Aligned the English and German editions (reply language, publishing rule, side plan storage) and replaced a personal workflow note in the German edition with a general rule.
+- Softened absolute wording about TextPass and the reader in the README files.
+
 ## 1.0.0 — 2026-12-30
 
 - First public release of PlanPass for Claude (`Claude Code`, `Cowork`, `Claude apps`) and Google Antigravity.

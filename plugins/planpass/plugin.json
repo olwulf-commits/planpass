@@ -1,7 +1,7 @@
 {
   "name": "planpass",
   "displayName": "PlanPass",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.png",
   "description": "Klärt Vorhaben vor dem Start: Infos und Quellen sammeln, 3–5 stille Annahmen prüfen (Material, Mensch, Web), klare Pläne bauen und mit 4 Grundfragen plus Nebenbefunden abklopfen.",
   "author": {

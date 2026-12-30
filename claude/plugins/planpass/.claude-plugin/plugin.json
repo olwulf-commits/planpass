@@ -1,7 +1,7 @@
 {
   "name": "planpass",
   "description": "Clarify goals before starting: gather facts and sources, test 3-5 hidden assumptions (material, user, web), build clear plans, and run a fast 4-question check with side findings.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://github.com/olwulf-commits/planpass/blob/main/PRIVACY.en.md",

@@ -5,7 +5,7 @@
 
 Many projects do not stall during execution, they stall right at the start. A piece of information is missing, a hidden assumption breaks down in practice, or halfway through it turns out that two parts do not fit together. When working with AI, you often notice this only after entire drafts, texts, or files have already been written.
 
-PlanPass steps in right before that happens. Before anything gets built or rewritten, you and the AI gather what is already there, what is missing, which questions need answers, and how the parts connect. It works for texts, websites, and code just as well as for everyday decisions.
+PlanPass steps in right before that happens. Before anything gets built or rewritten, you and the AI gather what is already there, what is missing, which questions need answers, and how the parts connect. It works for texts, websites, and code just as well as for everyday decisions. Small, clear tasks stay small: goal, riskiest assumption, next step.
 
 ## Two Tools in One Package
 
@@ -16,9 +16,9 @@ The plugin bundles two lightweight workflows you can trigger directly in chat â€
 Usually you begin with an idea, a task, or scattered notes. PlanPass organizes the effort in four clear steps before any real work begins:
 
 1. Gather what exists: What information, files, and sources are already on hand, what is missing, and what practical options exist?
-2. Surface critical hidden assumptions: What must be true for the plan to succeed? Instead of endless checklists, PlanPass lists only the 3 to 5 hidden assumptions on which the whole effort could actually fail.
+2. Surface critical hidden assumptions: What must be true for the plan to succeed? Instead of endless checklists, PlanPass lists only the 3 to 5 hidden assumptions on which the whole effort could actually fail, or fewer if there are fewer.
 3. Clarify in strict order: First, the AI checks the existing material itself. Second, it asks you concrete questions that only a person can decide. Third, it runs a brief, targeted lookup on the web or in sources â€” using your host AI platform's built-in search (if no web search is available, the point stays visibly open). Anything still unresolved stays marked as an open risk rather than being smoothed over.
-4. Build and pre-check the plan: Only on that clarified foundation does the plain-language plan take shape. PlanPass then checks its own draft against the four core questions below. As a built-in workflow rule, nothing is executed or changed until you give an explicit go-ahead.
+4. Build and pre-check the plan: Only on that clarified foundation does the plain-language plan take shape. PlanPass then checks its own draft against the four core questions below and corrects gaps before showing you the result. As a built-in workflow rule, nothing is executed or changed until you give an explicit go-ahead.
 
 ### On Any Draft with `/planpass-check`
 
@@ -39,7 +39,7 @@ All four open-source tools by Olaf Wulf cover a distinct stage of the workflow:
 
 - PlanPass (this repository) clarifies work before you start and offers a fast 4-question check for any draft.
 - [QuellPass](https://github.com/olwulf-commits/quellpass) steps in whenever hard facts, figures, or studies need deep, independent verification against primary sources with an evidence ledger.
-- [TextPass](https://github.com/olwulf-commits/textpass) edits German texts in seven structured steps for clarity, rhythm, and zero generic AI phrasing.
+- [TextPass](https://github.com/olwulf-commits/textpass) edits German texts in seven structured steps for clarity and rhythm and checks them for generic AI phrasing.
 - [Cross-Checking](https://github.com/olwulf-commits/cross-checking) takes over when a larger deliverable (such as a website, codebase, or major plan) needs independent multi-track review with two or four parallel tracks.
 
 ## Platforms and Getting Started

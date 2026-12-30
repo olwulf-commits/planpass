@@ -1,0 +1,14 @@
+{
+  "name": "planpass",
+  "description": "PlanPass: Clarify goals, gather facts and sources, test hidden assumptions, build solid plans, and run a fast 4-question check",
+  "owner": {
+    "name": "Olaf Wulf"
+  },
+  "plugins": [
+    {
+      "name": "planpass",
+      "source": "./claude/plugins/planpass",
+      "description": "Clarify goals before starting: gather facts and sources, test 3-5 hidden assumptions (material, user, web), build clear plans, and run a fast 4-question check with side findings"
+    }
+  ]
+}

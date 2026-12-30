@@ -1,0 +1,33 @@
+---
+name: planpass-check
+description: Schneller 4-Fragen-Check für Pläne, Texte, Code, Ideen und fertige Entwürfe. Beantwortet jede Frage am Original mit konkreter Fundstelle, prüft 3–5 stille Annahmen in fester Reihenfolge (Material, Mensch, kurze Websuche) und trennt Nebenbefunde sauber in einen Nebenplan ab.
+---
+
+# PlanPass-Check — Schnelle 4-Fragen-Prüfung
+
+Nutze diesen leichten Check für Code, Texte, Pläne, Entwürfe und alle anderen Ergebnisse. Schreibe immer in einfacher, klarer Alltagssprache.
+
+## Die vier Grundfragen
+
+Prüfe das Ergebnis mit diesen vier Fragen. Beantworte jede am Original und nenne die Stelle, auf die du dich stützt. Was sich nicht belegen lässt, bleibt offen.
+
+1. Ist das Ziel erreicht? Was wurde ursprünglich gewollt, und was liegt jetzt vor? Was fehlt, was ist nur teilweise da, was wurde anders verstanden?
+2. Wie funktioniert es? Erkläre in einfachen Worten, wie das Ergebnis arbeitet oder wirkt. Wo hakt der Ablauf, und was passiert, wenn etwas anders läuft als gedacht?
+3. Geht es darüber hinaus? Was ist dazugekommen, das niemand verlangt hat? Hilft es dem Ziel, stört es, oder gehört es in einen Nebenplan?
+4. Was ist betroffen? Was verändert sich dadurch noch? Denke an alles, was damit zusammenhängt: Dateien, Seiten, Inhalte, Menschen, Kosten, Zeit, Abläufe. Was davon wurde nicht bedacht?
+
+## Stille Annahmen
+
+Achte dabei auf stille Annahmen: Was muss wahr sein, damit das klappt? Nenne nur die drei bis fünf, an denen das Ganze scheitern könnte. Kläre sie in dieser Reihenfolge:
+1. Erst selbst am Material nachsehen.
+2. Dann den Nutzer fragen.
+3. Dann kurz im Internet oder in Quellen suchen (übernimmt die Hauptinstanz, sofern Websuche verfügbar ist; genutzte Quellen kurz mit Titel/Ort und Kernpunkt nennen; bei tiefem Faktenbedarf auf QuellPass hinweisen; ohne Websuche den Punkt ehrlich offenlassen).
+4. Was danach offen ist, bleibt als Risiko sichtbar stehen.
+
+## Nebenbefunde & Nebenplan
+
+Die Fragen sind ein Anfang, keine Grenze. Fällt dir etwas Wichtiges auf, das in keine passt, nenne es getrennt als Nebenbefund (gibt es keine, schreibe `Keine Nebenbefunde.`). Themennahe Nebenbefunde ordnest du nach Sinn gleich ein oder schlägst sie für den Schluss vor. Themenfremde Nebenbefunde nennst du kurz für später und gibst sie als eigenständigen Nebenplan (Kurz-Kontext, Fundstellen, nächste Schritte) aus, sodass der Nutzer ihn direkt in einem frischen Nebenchat weiterführen kann.
+
+## Optionaler frischer Leser & Modellwahl
+
+Der Check läuft schnell in einem Chat ohne Pflicht zu mehreren Agenten. Wünscht der Nutzer eine getrennte Lesesicht, starte optional `planpass-reader` (jederzeit mit dem vom Nutzer gewünschten Modell; fehlt ein Modell, melde das offen vor dem Start). Ändere während der Prüfung keine Dateien.

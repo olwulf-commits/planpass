@@ -1,0 +1,29 @@
+{
+  "name": "planpass",
+  "description": "Clarify goals before starting: gather facts and sources, test 3-5 hidden assumptions (material, user, web), build clear plans, and run a fast 4-question check with side findings.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/olwulf-commits/planpass/blob/main/PRIVACY.en.md",
+  "author": {
+    "name": "Olaf Wulf"
+  },
+  "homepage": "https://olwulf-commits.github.io/",
+  "keywords": [
+    "planning",
+    "assumptions",
+    "project planning",
+    "sources",
+    "research",
+    "checklist",
+    "decision making",
+    "plan review",
+    "risk analysis",
+    "PlanPass",
+    "Planung",
+    "Annahmen",
+    "Quellen",
+    "Prüfung",
+    "Nebenplan"
+  ]
+}

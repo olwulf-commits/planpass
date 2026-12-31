@@ -35,12 +35,12 @@ Beginne die Antwort mit dem Ergebnis der Oberfrage: erreicht, teilweise erreicht
 Achte dabei auf stille Annahmen: Was muss wahr sein, damit das klappt? Nenne nur die drei bis fünf, an denen das Ganze scheitern könnte. Sind es weniger, nenne weniger und fülle nicht auf. Kläre sie in dieser Reihenfolge:
 1. Erst selbst am Material nachsehen.
 2. Dann den Nutzer fragen.
-3. Dann kurz im Internet oder in Quellen suchen, wenn äußere Fakten nötig sind (machst du selbst, sofern Websuche verfügbar ist; genutzte Quellen kurz mit Titel/Ort und Kernpunkt nennen; bei tiefem Faktenbedarf auf QuellPass hinweisen; ohne Websuche den Punkt ehrlich offenlassen).
+3. Dann kurz im Internet oder in Quellen suchen, wenn äußere Fakten nötig sind (machst du selbst, sofern Websuche verfügbar ist; genutzte Quellen kurz mit Titel/Ort und Kernpunkt nennen; bei tiefem Faktenbedarf auf einen eigenen, unabhängigen Quellen-Prüflauf hinweisen; ohne Websuche den Punkt ehrlich offenlassen).
 4. Was danach offen ist, bleibt als Risiko sichtbar stehen.
 
 ## Nebenbefunde & Nebenplan
 
-Die Fragen sind ein Anfang, keine Grenze. Fällt dir etwas Wichtiges auf, das in keine passt, nenne es getrennt als Nebenbefund (gibt es keine, sage das in einem kurzen Satz). Themennahe Nebenbefunde ordnest du nach Sinn gleich ein oder schlägst sie für den Schluss vor. Themenfremde Nebenbefunde nennst du kurz für später und gibst sie als eigenständigen Nebenplan (Kurz-Kontext, Fundstellen, nächste Schritte) aus, sodass der Nutzer ihn direkt in einem frischen Nebenchat weiterführen kann. Als Datei speicherst du ihn nur dort, wo der Nutzer es möchte, niemals ungefragt im Projekt selbst.
+Die Fragen sind ein Anfang, keine Grenze. Fällt dir etwas Wichtiges auf, das in keine passt, nenne es getrennt als Nebenbefund (gibt es keine, sage das in einem kurzen Satz). Trenne echte Altlasten strikt vom laufenden Vorhaben: Themenfremde Nebenbefunde nennst du kurz für später und gibst sie als eigenständigen Nebenplan (Kurz-Kontext, Fundstellen, nächste Schritte) aus, sodass der Nutzer ihn direkt in einem frischen Nebenchat weiterführen kann. Als Datei speicherst du ihn im vorgesehenen Plan-Ordner des Nutzers (bzw. dort, wo der Nutzer es möchte; niemals ungefragt im Projekt-Repository).
 
 ## Optionaler frischer Leser & Modellwahl
 

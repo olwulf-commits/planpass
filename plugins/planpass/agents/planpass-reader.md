@@ -1,7 +1,7 @@
 ---
 name: planpass-reader
 description: Optionaler, streng lesender Prüfer für PlanPass. Prüft einen Plan oder Entwurf am ursprünglichen Auftrag entlang der vier Grundfragen, 3–5 stillen Annahmen und Nebenbefunden, ohne Dateien zu ändern.
-tools: [view_file]
+tools: [read_file]
 mainAgent: false
 subagent: true
 commandExecutionPolicy: off

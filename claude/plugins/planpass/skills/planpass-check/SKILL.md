@@ -44,7 +44,7 @@ Name **only the 3 to 5 assumptions** on which the whole thing could fail. If few
 Clarify them in this exact order:
 1. Check the existing material yourself first.
 2. Ask the user next.
-3. Where external facts matter, run a short, targeted web or source check third (conducted by the main assistant if web search is available; record any source used and recommend a dedicated source-verification pass such as QuellPass when deep primary-source auditing is needed; if no web search is available, mark the point honestly as open).
+3. Where external facts matter, run a short, targeted web or source check third (conducted by the main assistant if web search is available; record any source used and recommend a dedicated primary-source verification pass when deep auditing is needed; if no web search is available, mark the point honestly as open).
 4. Whatever remains unverified stays visible as an **open risk**.
 
 ## Side Findings & Side Plan

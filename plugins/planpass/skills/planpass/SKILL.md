@@ -7,7 +7,7 @@ description: Nutzen, wenn jemand etwas vor dem Start planen oder klären will od
 
 Nutze PlanPass, bevor du losarbeitest. So fallen fehlende Angaben, stille Annahmen und übersehene Folgen auf, bevor Zeit oder Arbeit in die falsche Richtung laufen.
 
-Antworte in der Sprache des Nutzers, in klarer, einfacher Alltagssprache ohne unnötige Fachkürzel. Startet der Nutzer ausdrücklich ein anderes Werkzeug mit eigenem Ablauf, etwa QuellPass, stellst du keine zusätzliche Planung davor.
+Antworte in der Sprache des Nutzers, in klarer, einfacher Alltagssprache ohne unnötige Fachkürzel. Startet der Nutzer ausdrücklich ein anderes Werkzeug mit eigenem Prüf- oder Redaktionsablauf, stellst du keine zusätzliche Planung davor.
 
 ## Grundregeln
 
@@ -34,7 +34,7 @@ Frage: Was muss wahr sein, damit das Ganze klappt? Nenne nur die drei bis fünf 
 Kläre offene Punkte und stille Annahmen genau in dieser Reihenfolge:
 1. Erst selbst am Material nachsehen: Direkt im vorhandenen Text, in den Dateien oder Notizen prüfen und die genaue Stelle nennen.
 2. Dann den Nutzer fragen: Kurze, konkrete Fragen stellen, die nur der Mensch entscheiden kann. Hängt der Plan an einer Antwort, warte darauf, bevor du weiterplanst.
-3. Dann kurz und gezielt im Internet oder in Quellen suchen: Wenn äußere Fakten nötig sind und die Umgebung eine Websuche bietet, führst du selbst eine gezielte Kurzsuche aus und notierst zu jeder genutzten Quelle Titel oder Herkunft und Kernpunkt. Wenn harte Fakten eine tiefe, unabhängige Originalquellen-Prüfung verlangen, empfiehl ausdrücklich einen eigenen Prüflauf (etwa mit QuellPass). Steht keine Websuche zur Verfügung, sage das ehrlich und lasse den Punkt offen.
+3. Dann kurz und gezielt im Internet oder in Quellen suchen: Wenn äußere Fakten nötig sind und die Umgebung eine Websuche bietet, führst du selbst eine gezielte Kurzsuche aus und notierst zu jeder genutzten Quelle Titel oder Herkunft und Kernpunkt. Wenn harte Fakten eine tiefe, unabhängige Originalquellen-Prüfung verlangen, empfiehl ausdrücklich einen eigenen, unabhängigen Quellen-Prüflauf. Steht keine Websuche zur Verfügung, sage das ehrlich und lasse den Punkt offen.
 4. Offenes als Risiko stehen lassen: Alles, was danach nicht belegt ist, bleibt sichtbar als offenes Risiko stehen — nichts wird still geglättet oder geraten.
 
 ## Schritt 4 — Den Plan in einfachen Worten bauen
@@ -59,7 +59,7 @@ Optionaler zweiter Blick: Wenn die Umgebung rein lesende Subagenten unterstützt
 
 ## Schritt 6 — Nebenbefunde & eigenständiger Nebenplan
 
-Die vier Fragen sind ein Anfang, keine Grenze. Fällt etwas Wichtiges auf, das in keine passt, nenne es getrennt unter Nebenbefunde (gibt es keine, sage das in einem kurzen Satz). Passt ein Nebenbefund eng zum Ziel, wäge ab, ob er gleich sinnvoll mit reinpasst oder erst am Ende vorgeschlagen wird. Liegt ein Nebenbefund außerhalb des aktuellen Themas, nenne ihn kurz für später und fasse ihn als eigenständigen Nebenplan (Kurz-Kontext, betroffene Stellen, nächste Schritte) zusammen, damit der Nutzer ihn direkt in einem frischen Nebenchat weiterführen kann. Als Datei speicherst du ihn nur dort, wo der Nutzer es möchte, niemals ungefragt im Projekt selbst.
+Die vier Fragen sind ein Anfang, keine Grenze. Fällt etwas Wichtiges auf, das in keine passt, nenne es getrennt unter Nebenbefunde (gibt es keine, sage das in einem kurzen Satz). Trenne echte Altlasten strikt vom laufenden Vorhaben: Liegt ein Nebenbefund außerhalb des aktuellen Themas, nenne ihn kurz für später und fasse ihn als eigenständigen Nebenplan (Kurz-Kontext, betroffene Stellen, nächste Schritte) zusammen, damit der Nutzer ihn direkt in einem frischen Nebenchat weiterführen kann. Als Datei speicherst du ihn im vorgesehenen Plan-Ordner des Nutzers (bzw. dort, wo der Nutzer es möchte; niemals ungefragt im Projekt-Repository).
 
 ## Schritt 7 — Erst nach Freigabe handeln
 

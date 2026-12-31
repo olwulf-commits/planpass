@@ -35,7 +35,7 @@ List **only the 3 to 5 hidden assumptions** that could actually make the effort 
 Resolve open questions and critical assumptions in this exact order:
 1. **Check the existing material first:** Inspect the provided text, files, or notes directly and cite the exact passage or location.
 2. **Ask the user next:** Formulate short, concrete questions for decisions, priorities, or context that only the person can answer. Wait for answers when a decision blocks the plan.
-3. **Run a short, targeted web or source check third:** Where external facts matter and the active environment provides web search, run a brief, focused lookup and note each used source with its title or origin and key takeaway. If deep, independent verification of primary sources is required, explicitly recommend a dedicated source-verification pass (such as QuellPass). If no web lookup is available in the current environment, state that honestly and keep the item open.
+3. **Run a short, targeted web or source check third:** Where external facts matter and the active environment provides web search, run a brief, focused lookup and note each used source with its title or origin and key takeaway. If deep, independent verification of primary sources is required, explicitly recommend a dedicated primary-source verification pass. If no web lookup is available in the current environment, state that honestly and keep the item open.
 4. **Keep unresolved items visible:** Anything still unverified after these steps remains clearly marked as an **open risk** — never hide uncertainty behind smooth phrasing.
 
 ## Step 4 — Build the Clear Plan

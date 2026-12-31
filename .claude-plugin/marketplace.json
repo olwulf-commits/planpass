@@ -1,6 +1,6 @@
 {
   "name": "planpass",
-  "description": "PlanPass: Clarify goals, gather facts and sources, test hidden assumptions, build solid plans, and run a fast 4-question check",
+  "description": "PlanPass: Pre-flight planning and 4-question check — gather facts and sources, test 3-5 hidden assumptions (material, user, optional web search), build clear plans, and optionally save local side plans or apply user-approved fixes",
   "owner": {
     "name": "Olaf Wulf"
   },
@@ -8,7 +8,7 @@
     {
       "name": "planpass",
       "source": "./claude/plugins/planpass",
-      "description": "Clarify goals before starting: gather facts and sources, test 3-5 hidden assumptions (material, user, web), build clear plans, and run a fast 4-question check with side findings"
+      "description": "Clarify goals before starting: gather facts and sources, test 3-5 hidden assumptions (material, user, optional web search), build clear plans, run a 4-question check, and optionally save out-of-scope side findings to a local side-plan file or apply user-approved fixes when asked"
     }
   ]
 }

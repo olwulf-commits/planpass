@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 — 2026-12-31
+
+- Completed a full 7-step TextPass revision (including separate question agent, structural pass, and fresh-reader comprehension check) and Humanizer-DE check on `README.de.md`, then translated `README.md` directly from the finalized German edition.
+- Explicitly documented optional web search and optional local side-plan file writing in `plugin.json`, `.claude-plugin/marketplace.json`, `claude/plugins/planpass/README.md`, and both top-level READMEs.
+- Expanded bilingual search keywords (German & English) and added `.gitignore` plus `plugins/planpass/README.md`.
+
 ## 1.0.1 — 2026-12-30
 
 - Gaps found by the four-question check now have a consequence: the plan is corrected first, then only the affected questions are repeated once.

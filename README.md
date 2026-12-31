@@ -1,7 +1,7 @@
 > [!NOTE]
-> **Language / Sprache:** Looking for the German version? Read **[README.de.md](README.de.md)** (Deutsche Fassung).
+> **Language / Sprache:** Looking for the German version? Read **[README.de.md](README.de.md)** (Deutsche Fassung) | **[QuellPass Tool Suite (quellpass.eu)](https://quellpass.eu)**
 
-# PlanPass — Clarify Before You Start
+# PlanPass — Clarify Before You Start (QuellPass Tool Suite · v1.1.1)
 
 Many projects do not stall during execution, they stall right at the first step. A piece of information is missing, a hidden assumption breaks down in everyday use, or halfway through it turns out that two parts do not fit together. When working with AI, you often notice this only after entire drafts, texts, or files are already sitting on the table.
 
@@ -17,16 +17,16 @@ Most efforts begin with nothing more than an idea, a task, or scattered notes. F
 
 For larger efforts with several steps or open questions, `/planpass` works through four steps in order:
 
-1. Gather what exists: What information, files, and sources are already available, what is still missing, and what practical options are open?
+1. Gather what exists & capture a Wish/Do-Not-Touch List: What information, files, and sources are already available, what is still missing, and what exactly did the user ask for — and explicitly forbid? If a larger effort still lacks a clear goal or sub-goals, PlanPass reminds you upfront and works them out together through concrete questions.
 2. Surface hidden assumptions: What must be true for the plan to hold? Instead of endless checklists, PlanPass lists only the three to five critical hidden assumptions on which the effort could fail — or fewer when fewer apply.
 3. Clarify in strict order: First, the AI checks the existing material itself. Second, it asks you concrete questions about decisions only a human can make. Only as a third step does it run a brief, targeted lookup via your AI platform's search feature on the web or in accessible sources, if external facts are needed. If no web search is available, the point stays visibly open. Anything still unclear after that stays visible as an open risk in the plan.
-4. Build and pre-check the plan: On that clarified foundation, the plan takes shape in plain words. Before showing it to you, PlanPass checks its own draft for goal fit, workflow, unasked additions, and affected areas, fixing any gaps it finds right away.
+4. Split large requests into small verifiable packages & pre-check without rubber-stamping: On that clarified foundation, the plan takes shape in plain words. Larger multi-part requests are automatically divided into small, sequential work packages (finish and verify one package before touching the next) instead of rushing everything at once. Before showing the plan, PlanPass checks every item directly against your original Wish & Do-Not-Touch List — never merely checking off its own work — and fixes any gaps right away.
 
 Out-of-scope ideas do not go into the main plan; they move into a separate side plan. As a fixed workflow rule inside the skill, nothing is executed until you give an explicit go-ahead.
 
 ### On Any Draft with `/planpass-check`
 
-When you already have a plan, text, draft, piece of code, or decision in front of you, `/planpass-check` reviews the result directly against your original request. If that request is missing from the chat, the skill first looks for it in the conversation and material or asks you directly — it never derives the goal from the finished result itself.
+When you already have a plan, text, draft, piece of code, or decision in front of you, `/planpass-check` reviews the real result item by item against a short **Wish & Do-Not-Touch List** taken straight from your original request — never merely rubber-stamping what the AI itself chose to do. If that request is missing from the chat, the skill first looks for it in the conversation and material or asks you directly.
 
 This 4-question check answers each core question against the original with a concrete reference; anything unverified stays open:
 
@@ -49,9 +49,9 @@ The plugin also bundles a strictly read-only reader, `planpass-reader`. It has n
 - Optional web search: In step 3, the AI may run a brief search via your AI platform's search feature when external facts are needed — never sending confidential content.
 - Optional writing: During the planning and review phase, PlanPass does not modify or delete project files on its own. The AI writes a local file during this phase only if you explicitly ask to save a side plan at a location you choose or approve applying suggested fixes after `/planpass-check`; actual execution starts only after your go-ahead.
 
-## Four Tools for Different Stages
+## Four Tools for Different Stages (QuellPass Tool Suite)
 
-PlanPass belongs to a freely available open-source family by Olaf Wulf in which each tool handles a distinct stage of the workflow:
+PlanPass belongs to the freely available open-source **QuellPass** tool suite by Olaf Wulf ([https://quellpass.eu](https://quellpass.eu)), in which each tool handles a distinct stage of the workflow:
 
 - PlanPass (this repository) clarifies work before you start and offers a fast 4-question check for any draft.
 - [QuellPass](https://github.com/olwulf-commits/quellpass) takes over whenever hard facts, figures, or studies need deep, independent verification against primary sources with an evidence ledger.
@@ -64,10 +64,17 @@ The repository ships two ready-to-use platform editions covering the same core w
 
 - Claude Code, Cowork, and Claude apps: The complete plugin lives in `claude/plugins/planpass/` with the catalog file `.claude-plugin/marketplace.json`. Its instructions are written in English for the international directory, while the plugin automatically replies in your language. Once approved in the official Claude plugin directory, it can be added there in one click; until then, you can add this repository directly as a custom plugin source in Claude Code.
 - Google Antigravity: The German edition lives in `plugins/planpass/` (for local use under `~/.gemini/config/plugins/planpass/`) and likewise replies in the language of your request.
-- Other AI tools: You can load the skill files directly from `plugins/planpass/skills/` (German) or `claude/plugins/planpass/skills/` (English); the optional reader applies there only if the host tool supports separate subagents.
+
+### Use in other AI tools in 3 simple steps (Cursor, Codex, Grok & more)
+
+This repository focuses on clean packages for **Google Antigravity** and **Claude**. Because all instructions are plain Markdown files, anyone can reuse PlanPass in other AI tools in three quick steps:
+
+1. **Grab the plain text files:** Download this repository and open `plugins/planpass/skills/` (German) or `claude/plugins/planpass/skills/` (English) — both `/planpass` and `/planpass-check` live in plain `SKILL.md` files without external dependencies.
+2. **Add them as rules or custom prompts:** Copy the chosen `SKILL.md` (and optionally `agents/planpass-reader.md` if your tool supports subagents) as project rules, custom instructions, or prompts into your AI tool (for example Cursor, OpenAI Codex, or Grok).
+3. **Keep the approval stop intact and run:** Start your prompt with your goal and material and let PlanPass walk through the wish/do-not-touch list, hidden assumptions, and small packages before anything is changed.
 
 Once PlanPass is set up, a plain sentence in chat is enough to try it out — for example: "Clarify my plan with PlanPass before we begin."
 
 ## Privacy and License
 
-PlanPass runs without its own servers, database, or tracking. Any optional web search in step 3 uses your host AI platform exclusively. Full details are available in [PRIVACY.en.md](PRIVACY.en.md) and on [olwulf-commits.github.io](https://olwulf-commits.github.io/). The entire repository is released under the MIT License ([LICENSE](LICENSE)).
+PlanPass runs without its own servers, database, or tracking. Any optional web search in step 3 uses your host AI platform exclusively. Full details are available in [PRIVACY.en.md](PRIVACY.en.md) and on [quellpass.eu](https://quellpass.eu). The entire repository is released under the MIT License ([LICENSE](LICENSE)).

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1 — 2026-12-31
+
+- **Small verifiable work packages, Wish & Do-Not-Touch List & no self-confirmation (`plugins/planpass` & `claude/plugins/planpass`, `1.1.1`):**
+  - Added mandatory user **Wish & Do-Not-Touch List** (goals/sub-goals + explicit prohibitions/untouched areas from the user's original words) and active reminder to clarify missing goals/sub-goals before starting.
+  - Added automatic splitting of large multi-part requests into small, sequential, individually verifiable work packages (finish-before-next) instead of pushing everything through at once or pushing the splitting back onto the user.
+  - Strengthened Step 5, `/planpass-check`, and `planpass-reader` against rubber-stamping own work: every check must verify the real outcome item by item against the user's Wish & Do-Not-Touch List (any missing wish or touched taboo fails the goal check).
+- **QuellPass branding, unified `https://quellpass.eu` URL, expanded keywords & 3-step reuse guide:** Unified homepage and overview links to `https://quellpass.eu`, added **QuellPass** tool-suite branding and 27 bilingual Claude keywords, kept original approved plugin icons byte-for-byte unchanged (`988,855` bytes), and added a plain 3-step reuse guide (EN & DE) for Cursor, Codex, Grok, and other AI tools.
+
 ## 1.1.0 — 2026-12-31
 
 - **Antigravity plugin (`plugins/planpass`, `1.1.0`)**: Replaced legacy tool name `view_file` with `read_file` in `planpass-reader.md`, removed private external-tool references (`QuellPass`/`qp/*`) from `planpass` and `planpass-check` for full portability, and aligned side-plan storage wording across all skills. Verified in a blind cross-plugin test in Antigravity (9/9 seeded defects detected plus real hidden codebase findings).

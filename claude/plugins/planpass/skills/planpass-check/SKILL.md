@@ -1,6 +1,6 @@
 ---
 name: planpass-check
-description: Fast 4-question check for plans, texts, code, ideas, and any finished draft. Answers each question against the original with concrete references, surfaces 3-5 critical hidden assumptions in fixed clarification order (material, user, web), and separates side findings into a standalone side plan.
+description: Part of the QuellPass tool suite: fast 4-question check for plans, texts, code, ideas, and any finished draft. Checks every item directly against the user's original wish-and-do-not-touch list (never rubber-stamping own work) with concrete references, surfaces 3-5 critical hidden assumptions in fixed order (material, user, web), and separates side findings into a standalone side plan.
 ---
 
 # PlanPass Check — Fast 4-Question Review
@@ -15,9 +15,11 @@ Always respond in the user's language (German for German requests, English for E
 - Never open or disclose credential files, private keys, or secret folders, and never put confidential content into a web search.
 - For a small result, a few lines per question are enough.
 
-## Find the Original Request First
+## Find the Original Request & Wish/Do-Not-Touch List First (No Self-Confirmation)
 
-Check against what the user originally asked for, in their own words. If it is not in front of you, look for it in the conversation and the material. If it is not there either, ask the user for it. Never derive the goal from the result itself, because then every result would pass.
+Check against what the user originally asked for, in their own words. If it is not in front of you, look for it in the conversation and the material. If it is not there either, ask the user for it. Never derive the goal from the result itself, and **never** settle for checking off only what the AI itself planned or changed.
+
+Before judging the result, write down a short **Wish & Do-Not-Touch List** straight from the user's original messages: (1) every explicit wish, goal, and required outcome; (2) every explicit exclusion, prohibition, or untouched area. Verify the real result item by item against that list. If even one user wish is missing or a prohibited area was touched, the lead question cannot pass (`partly reached` or `not reached`) — no matter how neat the rest of the work looks.
 
 ## Core Method
 

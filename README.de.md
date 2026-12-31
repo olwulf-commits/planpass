@@ -1,7 +1,7 @@
 > [!NOTE]
-> **Sprache / Language:** Dies ist die deutsche Beschreibung. Die englische Fassung steht in **[README.md](README.md)**.
+> **Sprache / Language:** Dies ist die deutsche Beschreibung. Die englische Fassung steht in **[README.md](README.md)** | **[QuellPass-Werkzeugreihe (quellpass.eu)](https://quellpass.eu)**
 
-# PlanPass — Erst klären, dann loslegen
+# PlanPass — Erst klären, dann loslegen (QuellPass-Werkzeugreihe · v1.1.1)
 
 Viele Vorhaben stocken nicht erst bei der Umsetzung, sondern bereits beim ersten Schritt. Eine Angabe fehlt, eine unausgesprochene Annahme trägt im Alltag nicht, oder mittendrin fällt auf, dass zwei Teile gar nicht zusammenpassen. Wer mit KI arbeitet, merkt das oft erst, wenn bereits ganze Entwürfe, Texte oder Dateien auf dem Tisch liegen.
 
@@ -17,16 +17,16 @@ Am Anfang steht meist nur eine Idee, eine Aufgabe oder loses Material. Bei klein
 
 Bei größeren Vorhaben mit mehreren Schritten oder offenen Fragen arbeitet `/planpass` der Reihe nach:
 
-1. Zusammensuchen: Was liegt an Informationen, Dateien und Quellen bereits vor, was fehlt noch, und welche Wege bieten sich an?
+1. Zusammensuchen & Wunsch-/Verbotsliste festhalten: Was liegt an Informationen, Dateien und Quellen bereits vor, was fehlt noch, und was genau wurde gewünscht — und ausdrücklich verboten? Fehlt bei einem größeren Vorhaben ein klares Ziel oder fehlen Teilziele, erinnert PlanPass vorab daran und erarbeitet sie gemeinsam über gezielte Fragen.
 2. Stille Annahmen aufdecken: Was muss wahr sein, damit der Plan trägt? Statt langer Listen nennt PlanPass nur die drei bis fünf kritischen Annahmen, an denen das Vorhaben scheitern könnte — oder weniger, wenn es weniger sind.
 3. In fester Reihenfolge klären: Zuerst sieht die KI selbst im vorhandenen Material nach. Danach stellt sie dir konkrete Fragen zu Punkten, die nur ein Mensch entscheiden kann. Erst als dritter Schritt sucht sie kurz und gezielt über die Suchfunktion deiner KI-Plattform im Web oder in zugänglichen Quellen, sofern äußere Fakten nötig sind. Fehlt ein Webzugriff, bleibt der Punkt sichtbar offen. Alles, was danach unklar bleibt, steht offen als Risiko im Plan.
-4. Plan bauen und prüfen: Auf diesem geklärten Boden entsteht der Plan in einfachen Worten. Bevor du ihn siehst, klopft PlanPass den eigenen Entwurf auf Ziel, Ablauf, ungefragte Zusätze und betroffene Bereiche ab und bessert gefundene Lücken direkt aus.
+4. Große Pakete in kleine Teilpakete teilen & ohne Selbstbestätigung vorprüfen: Auf diesem geklärten Boden entsteht der Plan in einfachen Worten. Größere Gesamtaufträge werden selbstständig in kleine, nacheinander prüfbare Teilpakete (Fertig-vor-Weiter) zerlegt, statt alles auf einmal durchzuziehen. Bevor du den Plan siehst, prüft PlanPass jeden Punkt hart gegen deine ursprüngliche Wunsch- und Verbotsliste — niemals nur die eigene Arbeit abhakend — und bessert Lücken direkt aus.
 
 Themenfremde Ideen wandern nicht in den Hauptplan, sondern in einen eigenen Nebenplan. Als feste Arbeitsregel im Skill gilt außerdem: Umgesetzt wird erst nach deinem ausdrücklichen Go.
 
 ### Am fertigen Entwurf mit `/planpass-check`
 
-Liegt bereits ein Plan, ein Text, ein Entwurf, Code oder eine Entscheidung vor, prüft `/planpass-check` das Ergebnis direkt gegen deinen ursprünglichen Auftrag. Fehlt dieser Auftrag im Chat, sucht der Skill zuerst im Gespräch und im Material danach oder fragt dich direkt — er leitet das Ziel niemals aus dem fertigen Ergebnis ab.
+Liegt bereits ein Plan, ein Text, ein Entwurf, Code oder eine Entscheidung vor, prüft `/planpass-check` das echte Ergebnis Punkt für Punkt gegen eine kurze **Wunsch- und Verbotsliste** aus deinen Original-Worten — niemals als bloße Selbstbestätigung der eigenen KI-Arbeit. Fehlt dieser Auftrag im Chat, sucht der Skill zuerst im Gespräch und im Material danach oder fragt dich direkt.
 
 Jede der vier Grundfragen beantwortet der 4-Fragen-Check am Original mit konkreter Fundstelle; Unbelegtes bleibt offen:
 
@@ -49,9 +49,9 @@ Zusätzlich gehört der streng lesende Gegenleser `planpass-reader` zum Plugin. 
 - Optionale Websuche: In Schritt 3 darf die KI bei äußeren Fakten kurz über die Suchfunktion deiner KI-Plattform suchen — niemals mit vertraulichen Inhalten.
 - Optionales Schreiben: Während der Planungs- und Prüfphase ändert oder löscht PlanPass keine Projektdateien von sich aus. Eine lokale Datei schreibt die KI in dieser Phase nur, wenn du einen Nebenplan ausdrücklich an einem gewünschten Ort speichern oder vorgeschlagene Korrekturen nach `/planpass-check` anwenden lässt; die eigentliche Umsetzung startet erst nach deinem Go.
 
-## Vier Werkzeuge für verschiedene Phasen
+## Vier Werkzeuge für verschiedene Phasen (QuellPass-Werkzeugreihe)
 
-PlanPass ist Teil einer frei zugänglichen Open-Source-Familie von Olaf Wulf, bei der jedes Werkzeug eine eigene Aufgabe übernimmt:
+PlanPass ist Teil der frei zugänglichen Open-Source-Familie **QuellPass** von Olaf Wulf ([https://quellpass.eu](https://quellpass.eu)), bei der jedes Werkzeug eine eigene Aufgabe übernimmt:
 
 - PlanPass (dieses Repository) klärt Vorhaben vor dem Start und bietet mit `/planpass-check` eine schnelle 4-Fragen-Prüfung für jeden Entwurf.
 - [QuellPass](https://github.com/olwulf-commits/quellpass) übernimmt, sobald harte Fakten, Zahlen oder Studien eine tiefe, unabhängige Originalquellen-Prüfung mit eigener Belegakte brauchen.
@@ -64,10 +64,17 @@ Das Repository enthält zwei fertige Plattform-Varianten mit demselben Kernablau
 
 - Claude Code, Cowork und Claude-Apps: Das fertige Plugin liegt unter `claude/plugins/planpass/` mit der Katalogdatei `.claude-plugin/marketplace.json`. Die Anweisungen sind für das internationale Verzeichnis auf Englisch geschrieben; das Plugin antwortet aber automatisch in deiner Sprache. Sobald das Plugin im Claude-Verzeichnis freigegeben ist, lässt es sich dort mit einem Klick hinzufügen; bis dahin kannst du das Repository direkt als eigene Plugin-Quelle in Claude Code einbinden.
 - Google Antigravity: Die deutsche Ausgabe liegt unter `plugins/planpass/` (für die lokale Nutzung im Ordner `~/.gemini/config/plugins/planpass/`) und antwortet ebenfalls in der Sprache deiner Anfrage.
-- Andere KI-Werkzeuge: Du kannst die Skill-Dateien direkt aus `plugins/planpass/skills/` (Deutsch) oder `claude/plugins/planpass/skills/` (Englisch) laden; der optionale Gegenleser greift dort nur, falls das Werkzeug eigene Unteragenten unterstützt.
+
+### In 3 einfachen Schritten selbst in anderen KIs nutzen (Cursor, Codex, Grok & mehr)
+
+Dieses Repository pflegt fertige Pakete für **Google Antigravity** und **Claude**. Weil alle Anleitungen einfache Markdown-Textdateien sind, kannst du PlanPass in drei kurzen Schritten selbst in jede andere KI übernehmen:
+
+1. **Textdateien holen:** Lade das Repository herunter und öffne `plugins/planpass/skills/` (Deutsch) oder `claude/plugins/planpass/skills/` (Englisch) — sowohl `/planpass` als auch `/planpass-check` stehen als einfache `SKILL.md`-Dateien ohne Fremd-Abhängigkeiten bereit.
+2. **Als Regeln oder Prompts einfügen:** Kopiere die gewünschte `SKILL.md` (und optional `agents/planpass-reader.md`, falls deine KI Unteragenten kennt) als Projektregeln, Custom Instructions oder Prompt in deine KI (z. B. Cursor, OpenAI Codex oder Grok).
+3. **Freigabe-Stopp beibehalten und starten:** Gib Ziel und Material vor und lass PlanPass zuerst Wunsch-/Verbotsliste, stille Annahmen und kleine Teilpakete klären, bevor irgendetwas geändert wird.
 
 Sobald PlanPass eingerichtet ist, reicht zum Ausprobieren ein normaler Satz im Chat, etwa: „Klär mein Vorhaben mit PlanPass, bevor wir anfangen.“
 
 ## Datenschutz und Lizenz
 
-PlanPass läuft ohne eigene Server, Datenbank oder Tracking. Eine optionale Websuche in Schritt 3 nutzt ausschließlich deine jeweilige KI-Plattform. Ausführliche Hinweise stehen in [PRIVACY.md](PRIVACY.md) und auf [olwulf-commits.github.io](https://olwulf-commits.github.io/). Das gesamte Repository steht unter der MIT License ([LICENSE](LICENSE)).
+PlanPass läuft ohne eigene Server, Datenbank oder Tracking. Eine optionale Websuche in Schritt 3 nutzt ausschließlich deine jeweilige KI-Plattform. Ausführliche Hinweise stehen in [PRIVACY.md](PRIVACY.md) und auf [quellpass.eu](https://quellpass.eu). Das gesamte Repository steht unter der MIT License ([LICENSE](LICENSE)).

@@ -1,6 +1,6 @@
 ---
 name: planpass
-description: Nutzen, wenn jemand etwas vor dem Start planen oder klären will oder wenn ein Projekt, Text, eine Website, Code oder eine Entscheidung mehrere Schritte, offene Fragen oder ein unklares Ziel hat. Nicht für kleine, klare Einzelaufgaben. Sammelt vorhandene Infos und Quellen, deckt 3–5 stille Annahmen auf, klärt in fester Reihenfolge (Material, Mensch, kurze Websuche), ordnet Zusammenhänge, baut einen klaren Plan und klopft ihn mit vier Grundfragen plus Nebenbefunden ab.
+description: Teil der QuellPass-Werkzeugreihe: Nutzen, wenn jemand etwas vor dem Start planen oder klären will oder wenn ein Projekt, Text, eine Website, Code oder eine Entscheidung mehrere Schritte, offene Fragen oder ein unklares Ziel hat. Nicht für kleine, klare Einzelaufgaben. Hält die Wunsch- und Verbotsliste im Wortlaut fest, sammelt Infos und Quellen, deckt 3–5 stille Annahmen in fester Reihenfolge auf, teilt große Aufträge selbstständig in kleine prüfbare Teilpakete (Fertig-vor-Weiter) und prüft den Plan hart am echten Nutzerauftrag mit vier Grundfragen plus Nebenbefunden.
 ---
 
 # PlanPass — Erst klären, dann loslegen
@@ -18,7 +18,7 @@ Antworte in der Sprache des Nutzers, in klarer, einfacher Alltagssprache ohne un
 ## Schritt 1 — Zusammensuchen: Was ist da, was fehlt?
 
 Prüfe die Anfrage und das übergebene Material genau:
-- Der ursprüngliche Auftrag: Halte ihn in den Worten des Nutzers fest. Schritt 5 prüft den Plan daran.
+- Der ursprüngliche Auftrag & Wunsch-/Verbotsliste: Halte den Auftrag in den Worten des Nutzers fest und erstelle daraus eine kurze, nummerierte **Wunsch-, Ziel- und Verbotsliste**: (1) jedes ausdrückliche Ziel, Teilziel und geforderte Ergebnis, (2) jedes ausdrückliche Verbot, Tabu und jeder unberührte Bereich. Fehlt bei einer größeren Aufgabe ein klares Ziel oder fehlen Teilziele, erinnere den Nutzer aktiv daran und erarbeite sie in Schritt 3 gemeinsam über konkrete Fragen, statt still zu raten. Schritt 5 prüft den Plan direkt an dieser Liste.
 - Was bereits vorliegt: Ziel, vorhandene Dateien, bekannte Quellen, feste Vorgaben und Grenzen.
 - Was fehlt: Konkrete Lücken, ungeklärte Entscheidungen oder fehlende Belege.
 - Was man tun kann und wie alles zusammenpasst: Praktische Wege und wichtige Abhängigkeiten in einfachen Worten.
@@ -37,15 +37,17 @@ Kläre offene Punkte und stille Annahmen genau in dieser Reihenfolge:
 3. Dann kurz und gezielt im Internet oder in Quellen suchen: Wenn äußere Fakten nötig sind und die Umgebung eine Websuche bietet, führst du selbst eine gezielte Kurzsuche aus und notierst zu jeder genutzten Quelle Titel oder Herkunft und Kernpunkt. Wenn harte Fakten eine tiefe, unabhängige Originalquellen-Prüfung verlangen, empfiehl ausdrücklich einen eigenen, unabhängigen Quellen-Prüflauf. Steht keine Websuche zur Verfügung, sage das ehrlich und lasse den Punkt offen.
 4. Offenes als Risiko stehen lassen: Alles, was danach nicht belegt ist, bleibt sichtbar als offenes Risiko stehen — nichts wird still geglättet oder geraten.
 
-## Schritt 4 — Den Plan in einfachen Worten bauen
+## Schritt 4 — Den Plan in einfachen Worten bauen (große Pakete selbstständig teilen)
 
-Erstelle auf dieser sauberen Grundlage den konkreten Plan mit klarem Ziel, Grenzen, geordneten Schritten, genutzten Quellen samt Kernpunkten und verbleibenden Risiken. Themenfremde Ideen trennst du sauber für einen eigenständigen Nebenplan (Schritt 6) ab.
+Erstelle auf dieser sauberen Grundlage den konkreten Plan mit klarem Ziel, Teilzielen, der nummerierten **Wunsch- und Verbotsliste** aus den Original-Worten des Nutzers, genutzten Quellen samt Kernpunkten und verbleibenden Risiken:
+- **Gesamtpaket annehmen, intern in kleine Teilpakete schneiden (Fertig-vor-Weiter):** Gibt der Nutzer ein größeres Gesamtpaket als einen Auftrag vor (z. B. mehrere Plugins, Seiten, Dateien oder Arbeitsbereiche), darf weder alles in einem unübersichtlichen Durchgang gleichzeitig umgebaut noch die Aufteilung auf den Nutzer abgewälzt werden. Zerlege das Gesamtpaket selbstständig entlang der geklärten Teilziele in kleine, sauber getrennte, einzeln prüfbare **Teilpakete** (z. B. ein Plugin oder ein Bereich nach dem anderen). Jedes Teilpaket bekommt seine eigene kurze Wunsch- und Verbotsliste und wird erst komplett umgesetzt und gegen diese Liste geprüft, bevor das nächste Teilpaket angefasst wird. Zeige dem Nutzer eine kurze Übersicht (erledigt / gerade dran / noch offen).
+- Themenfremde Ideen trennst du sauber für einen eigenständigen Nebenplan (Schritt 6) ab.
 
-## Schritt 5 — Die vier Grundfragen direkt am Plan prüfen
+## Schritt 5 — Die vier Grundfragen direkt am Plan prüfen (keine Selbstbestätigung)
 
-Prüfe den Planentwurf am ursprünglichen Auftrag und nenne zu jeder Antwort die konkrete Stelle (Unbelegtes bleibt offen):
-1. Ist das Ziel erreicht? Das ist die Oberfrage. Was wurde ursprünglich gewollt, und was deckt der Plan ab? Was fehlt, was ist nur teilweise da, was wurde anders verstanden?
-2. Wie funktioniert es? Erkläre in einfachen Worten, wie der Plan arbeitet oder wirkt. Wo hakt der Ablauf, und was passiert, wenn etwas anders läuft als gedacht?
+Hake niemals nur ab, was du selbst geplant oder geändert hast. Prüfe den Planentwurf Punkt für Punkt gegen die **Wunsch-, Ziel- und Verbotsliste aus den Original-Worten des Nutzers** und nenne zu jeder Antwort die konkrete Stelle (Unbelegtes bleibt offen):
+1. Ist das Ziel erreicht? Das ist die Oberfrage. Prüfe jeden einzelnen Nutzer-Wunsch und jedes ausdrückliche Verbot/Tabu gegen den Plan: Was fehlt, was ist nur teilweise da, was wurde anders verstanden oder gefährdet einen unberührten Bereich? Fehlt auch nur ein Nutzer-Wunsch oder wird ein Tabu verletzt, ist das Ziel **nicht** erreicht.
+2. Wie funktioniert es? Erkläre in einfachen Worten, wie der Plan arbeitet oder wirkt. Sind größere Gesamtaufträge sauber in kleine, nacheinander prüfbare Teilpakete (Fertig-vor-Weiter) geteilt? Wo hakt der Ablauf, und was passiert, wenn etwas anders läuft als gedacht?
 3. Geht es darüber hinaus? Was ist dazugekommen, das niemand verlangt hat? Hilft es dem Ziel, stört es, oder gehört es in einen Nebenplan?
 4. Was ist betroffen? Was verändert sich dadurch noch? Denke an alles, was damit zusammenhängt: Dateien, Seiten, Inhalte, Menschen, Kosten, Zeit, Abläufe. Was davon wurde nicht bedacht?
 

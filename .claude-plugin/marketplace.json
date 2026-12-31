@@ -1,6 +1,6 @@
 {
   "name": "planpass",
-  "description": "PlanPass: Pre-flight planning and 4-question check — gather facts and sources, test 3-5 hidden assumptions (material, user, optional web search), build clear plans, and optionally save local side plans or apply user-approved fixes",
+  "description": "Part of the QuellPass tool suite: Pre-flight planning and 4-question check — clarify goals, split large requests into small verifiable work packages with a user wish-and-do-not-touch list, test 3-5 hidden assumptions (material, user, optional web search), check results against the original request (never rubber-stamping own work), and optionally save local side plans or apply user-approved fixes",
   "owner": {
     "name": "Olaf Wulf"
   },
@@ -8,7 +8,7 @@
     {
       "name": "planpass",
       "source": "./claude/plugins/planpass",
-      "description": "Clarify goals before starting: gather facts and sources, test 3-5 hidden assumptions (material, user, optional web search), build clear plans, run a 4-question check, and optionally save out-of-scope side findings to a local side-plan file or apply user-approved fixes when asked"
+      "description": "Part of the QuellPass tool suite: Clarify goals before starting, split large requests into small sequential work packages with an explicit user wish-and-do-not-touch list, gather facts and sources, test 3-5 hidden assumptions (material, user, optional web search), run a 4-question check directly against the user's original requirements (no self-confirmation), and optionally save out-of-scope side findings to a local side-plan file or apply user-approved fixes when asked"
     }
   ]
 }

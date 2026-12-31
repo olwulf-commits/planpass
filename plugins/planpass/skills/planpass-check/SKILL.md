@@ -1,6 +1,6 @@
 ---
 name: planpass-check
-description: Schneller 4-Fragen-Check für Pläne, Texte, Code, Ideen und fertige Entwürfe. Beantwortet jede Frage am Original mit konkreter Fundstelle, prüft 3–5 stille Annahmen in fester Reihenfolge (Material, Mensch, kurze Websuche) und trennt Nebenbefunde sauber in einen Nebenplan ab.
+description: Teil der QuellPass-Werkzeugreihe: Schneller 4-Fragen-Check für Pläne, Texte, Code, Ideen und fertige Entwürfe. Prüft jeden Punkt hart gegen die Wunsch- und Verbotsliste aus den Original-Worten des Nutzers (keine Selbstbestätigung) mit konkreter Fundstelle, prüft 3–5 stille Annahmen in fester Reihenfolge (Material, Mensch, kurze Websuche) und trennt Nebenbefunde sauber in einen Nebenplan ab.
 ---
 
 # PlanPass-Check — Schnelle 4-Fragen-Prüfung
@@ -13,9 +13,11 @@ Nutze diesen leichten Check für Code, Texte, Pläne, Entwürfe und alle anderen
 - Öffne und nenne niemals Zugangsdaten, private Schlüssel oder Geheimnis-Ordner, und schreibe nichts Vertrauliches in eine Websuche.
 - Bei einem kleinen Ergebnis genügen wenige Zeilen je Frage.
 
-## Zuerst den ursprünglichen Auftrag finden
+## Zuerst den ursprünglichen Auftrag & Wunsch-/Verbotsliste finden (keine Selbstbestätigung)
 
-Geprüft wird an dem, was der Nutzer ursprünglich wollte, in seinen Worten. Liegt der Auftrag nicht vor, suche ihn im Gespräch und im Material. Steht er auch dort nicht, frage den Nutzer danach. Leite das Ziel niemals aus dem Ergebnis selbst ab, denn dann würde jedes Ergebnis bestehen.
+Geprüft wird an dem, was der Nutzer ursprünglich wollte, in seinen Worten. Liegt der Auftrag nicht vor, suche ihn im Gespräch und im Material. Steht er auch dort nicht, frage den Nutzer danach. Leite das Ziel niemals aus dem Ergebnis selbst ab, und hake **niemals** nur ab, was die KI selbst geplant oder geändert hat.
+
+Erstelle vor dem Urteil aus den Original-Nachrichten des Nutzers eine kurze **Wunsch- und Verbotsliste**: (1) jeder ausdrückliche Wunsch, jedes Ziel und jedes geforderte Ergebnis, (2) jedes ausdrückliche Verbot, Tabu und jeder Bereich, der unberührt bleiben muss. Prüfe das reale Ergebnis Punkt für Punkt gegen genau diese Liste. Fehlt auch nur ein Nutzer-Wunsch oder wurde ein verbotener Bereich angefasst, ist die Oberfrage zwingend `teilweise erreicht` oder `nicht erreicht` — egal wie sauber der Rest aussieht.
 
 ## Die vier Grundfragen
 

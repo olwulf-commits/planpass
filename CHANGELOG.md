@@ -3,7 +3,7 @@
 ## 1.1.0 — 2026-12-31
 
 - **Antigravity plugin (`plugins/planpass`, `1.1.0`)**: Replaced legacy tool name `view_file` with `read_file` in `planpass-reader.md`, removed private external-tool references (`QuellPass`/`qp/*`) from `planpass` and `planpass-check` for full portability, and aligned side-plan storage wording across all skills. Verified in a blind cross-plugin test in Antigravity (9/9 seeded defects detected plus real hidden codebase findings).
-- **Claude plugin (`claude/plugins/planpass`, prepared on `1.0.2`)**: Applied matching portability and side-plan wording updates to both Claude skills; Claude version bump pending live verification in Claude Code.
+- **Claude plugin (`claude/plugins/planpass`, `1.1.0`)**: Applied matching portability and side-plan wording updates to both Claude skills and verified `/planpass-check` live on `claude.ai` (goal check, 4 core questions with anchors, hidden assumptions, clean side findings, and approval gate before edits).
 
 ## 1.0.2 — 2026-12-31
 

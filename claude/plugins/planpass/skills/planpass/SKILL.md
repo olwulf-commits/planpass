@@ -7,7 +7,7 @@ description: Part of the QuellPass tool suite: use before starting multi-step or
 
 Use PlanPass **before** taking action so hidden assumptions, missing facts, and overlooked side effects are caught early rather than halfway through the work.
 
-Always respond in the user's language (German for German requests, English for English requests) using clear, plain everyday wording without unnecessary jargon. This includes headings and fixed phrases such as "Side Findings" or "No side findings": translate them.
+Always respond in the user's language (German for German requests, English for English requests) using clear, plain everyday wording without unnecessary jargon. This includes headings and fixed phrases such as "Side Findings" or "No side findings": translate them. If the user explicitly invokes another tool with its own workflow or review protocol, do not put an extra planning loop in front of it.
 
 ## Ground Rules
 
@@ -18,7 +18,7 @@ Always respond in the user's language (German for German requests, English for E
 ## Step 1 — Gather What Exists and What Is Missing
 
 Look closely at the user's request and any material or files they provided:
-- **The original request & wish/do-not-touch list:** Keep the request in the user's own words and build a short, numbered **Wish & Do-Not-Touch List** straight from their original messages: (1) every explicit goal, sub-goal, and required outcome; (2) every explicit prohibition, taboo, and untouched area. If a larger effort still lacks a clear goal or sub-goals, explicitly remind the user and work them out together through concrete questions in Step 3 instead of guessing. Step 5 checks the plan directly against this list.
+- **The original request & wish/do-not-touch list:** Keep the request in the user's own words and build a short, numbered **Wish & Do-Not-Touch List** straight from their original messages: (1) every explicit goal, sub-goal, and required outcome; (2) every explicit prohibition, taboo, and untouched area. If a larger effort still lacks a clear goal, sub-goals, or taboos, explicitly remind the user **first** and clarify them with a few short, concrete questions (final outcome, sub-goals and order, taboos/untouched areas, done criteria, boundaries) before testing hidden assumptions in Step 2 — never plan on guesswork while a core decision is open. Step 5 checks the plan directly against this list.
 - **What is already known:** Goals, available material, existing sources, constraints, and fixed decisions.
 - **What is missing:** Concrete information gaps, unclear scope, or missing sources.
 - **What can be done and how pieces fit together:** Outline practical options and key dependencies in simple terms.
@@ -41,8 +41,8 @@ Resolve open questions and critical assumptions in this exact order:
 ## Step 4 — Build the Clear Plan (Split Large Requests Into Small Verifiable Packages)
 
 Once the key facts and assumptions are clarified, write a concise, step-by-step plan in plain language:
-- Clear goal, sub-goals, and the numbered **Wish & Do-Not-Touch List** from the user's original words.
-- **Split large multi-part requests yourself (finish-before-next):** When the user hands over a larger bundle as one request (such as several plugins, pages, files, or work areas), do **not** push everything through in one sprawling pass and do **not** push the splitting work back onto the user. Divide the overall request into small, cleanly separated, individually verifiable **work packages** (for example, one plugin or one area at a time). Give each package its own focused wish-and-do-not-touch checks and finish and verify one package completely before touching the next.
+- Clear goal, sub-goals, boundaries, and the numbered **Wish & Do-Not-Touch List** from the user's original words.
+- **Split large multi-part requests yourself (finish-before-next):** When the user hands over a larger bundle as one request (such as several plugins, pages, files, or work areas), do **not** push everything through in one sprawling pass and do **not** push the splitting work back onto the user. Divide the overall request into small, cleanly separated, individually verifiable **work packages** (for example, one plugin or one area at a time). Give each package its clear package goal, touched areas, taboos, ordered steps, a verifiable done check, and a hard stop before the next package.
 - Ordered steps showing how the parts fit together and a short live overview of all packages (done / current / remaining).
 - Sources used (with key facts) and remaining open risks.
 - Out-of-scope ideas separated cleanly into a standalone **Side Plan** (see Step 6).
@@ -61,7 +61,7 @@ Never merely check off what you chose to plan or edit. Check the plan item by it
 - What still cannot be solved goes to the user as a question or stays visible as an **open risk**.
 - Tell the user briefly what the check changed.
 
-Optional second look: If the host supports read-only subagents and the plan is substantial, you may invoke `planpass-reader` (respecting any model choice the user specifies). Give it the original request in the user's words, the draft plan, the exact files or passages to read, and what is already clarified. Verify its findings against the original before you adopt them. Call it a separate pass, not a guaranteed unbiased one, because some hosts pass on background context. In single-context environments, run the four questions directly and note that honestly.
+Optional second look: If the host supports read-only subagents and the plan is substantial, you may invoke `planpass-reader` (respecting any model choice the user specifies). Give it the original request in the user's words, the wish-and-do-not-touch list, the draft plan including the work-package split, the exact files or passages to read, and what is already clarified. Verify its findings against the original before you adopt them. Call it a separate pass, not a guaranteed unbiased one, because some hosts pass on background context. In single-context environments, run the four questions directly and note that honestly.
 
 ## Step 6 — Side Findings & Standalone Side Plan
 
@@ -69,6 +69,11 @@ The four questions are a starting point, not a limit. Always include a dedicated
 - If a side finding fits closely into the current goal, weigh whether to include it now or propose it at the end.
 - If a side finding lies outside the current topic, mention it briefly for later and output a self-contained **Side Plan** block (short context, affected places, and clear next steps) so the user can continue directly in a fresh separate chat without mixing topics. Save it as a file only where the user wants it, never unasked inside the project itself.
 
-## Step 7 — Stop Before Executing
+## Step 7 — Stop Before Executing (Compact Status Table at the Top)
+
+Keep a short live step checklist while working on multi-step plans. Start your finished plan reply **immediately in line 1 with a compact Markdown status table (Variant A — no emoji dots, no color hacks, no HTML)**:
+- German pattern: header `| PLANSTATUS | OFFEN | RISIKEN | BEREIT |`, separator `| --- | --- | --- | --- |`, and row `| [STOPP] KLÄRUNG OFFEN | N | N | N |` (or `| [PRÜFEN] OFFENE RISIKEN | N | N | N |` / `| [OK] BEREIT FÜR GO | N | N | N |`; `BEREIT` counts ready work packages or verified core items).
+- English pattern: header `| PLAN STATUS | OPEN | RISKS | READY |`, separator `| --- | --- | --- | --- |`, and row `| [STOP] CLARIFICATION NEEDED | N | N | N |` (or `| [CHECK] OPEN RISKS | N | N | N |` / `| [OK] READY FOR GO | N | N | N |`; `READY` counts ready work packages or verified core items).
+- Follow with four concise blocks: (1) Must clarify / Open blockers, (2) Check / Open risks, (3) Ready (work packages & wish/do-not-touch list), (4) Side Findings (separate for later).
 
 PlanPass prepares and verifies the plan. Do not modify project files, delete anything, or publish changes until the user explicitly approves the plan.

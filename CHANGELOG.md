@@ -1,12 +1,20 @@
 # Changelog
 
+## 1.1.2 — 2027-01-01
+
+- **All 5 review fixes & unified top status table (Variant A) (`plugins/planpass` & `claude/plugins/planpass`, `1.1.2`):**
+  - Clarified Step 1 → 2 → 3 order: missing goals, sub-goals, and taboos are clarified **first** with short concrete questions (outcome, sub-goals/order, taboos, done criteria, boundaries) and a hard stop against planning on guesswork before Step 2 tests hidden assumptions.
+  - Added a fixed work-package structure in Step 4 (package goal, touched areas, taboos, ordered steps, done check, stop before next package), restored boundaries/ordered-steps parity across DE and EN, enforced strict `not reached` (`nicht erreicht`) on taboo violations in `/planpass-check`, and passed the Wish & Do-Not-Touch List (plus package split) explicitly to `planpass-reader`.
+  - Added the unified Variant A top status table (no emojis, no HTML, no color codes), live step checklist, and 4 concise report blocks to `/planpass` and `/planpass-check` (DE + EN).
+  - Kept the live-approved Claude homepage URL `https://olwulf-commits.github.io/` in `claude/plugins/planpass/.claude-plugin/plugin.json`, deduplicated the 26 bilingual Claude keywords, and removed the plugin icon from `claude/plugins/planpass/` so text updates pass automated review without image-change holds.
+
 ## 1.1.1 — 2026-12-31
 
 - **Small verifiable work packages, Wish & Do-Not-Touch List & no self-confirmation (`plugins/planpass` & `claude/plugins/planpass`, `1.1.1`):**
   - Added mandatory user **Wish & Do-Not-Touch List** (goals/sub-goals + explicit prohibitions/untouched areas from the user's original words) and active reminder to clarify missing goals/sub-goals before starting.
   - Added automatic splitting of large multi-part requests into small, sequential, individually verifiable work packages (finish-before-next) instead of pushing everything through at once or pushing the splitting back onto the user.
   - Strengthened Step 5, `/planpass-check`, and `planpass-reader` against rubber-stamping own work: every check must verify the real outcome item by item against the user's Wish & Do-Not-Touch List (any missing wish or touched taboo fails the goal check).
-- **QuellPass branding, unified `https://quellpass.eu` URL, expanded keywords & 3-step reuse guide:** Unified homepage and overview links to `https://quellpass.eu`, added **QuellPass** tool-suite branding and 27 bilingual Claude keywords, kept original approved plugin icons byte-for-byte unchanged (`988,855` bytes), and added a plain 3-step reuse guide (EN & DE) for Cursor, Codex, Grok, and other AI tools.
+- **QuellPass branding, expanded keywords & 3-step reuse guide:** Added **QuellPass** tool-suite branding, bilingual Claude keywords, kept original approved plugin icons byte-for-byte unchanged (`988,855` bytes), and added a plain 3-step reuse guide (EN & DE) for other AI tools.
 
 ## 1.1.0 — 2026-12-31
 

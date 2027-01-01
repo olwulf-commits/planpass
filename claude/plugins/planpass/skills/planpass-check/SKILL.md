@@ -19,7 +19,7 @@ Always respond in the user's language (German for German requests, English for E
 
 Check against what the user originally asked for, in their own words. If it is not in front of you, look for it in the conversation and the material. If it is not there either, ask the user for it. Never derive the goal from the result itself, and **never** settle for checking off only what the AI itself planned or changed.
 
-Before judging the result, write down a short **Wish & Do-Not-Touch List** straight from the user's original messages: (1) every explicit wish, goal, and required outcome; (2) every explicit exclusion, prohibition, or untouched area. Verify the real result item by item against that list. If even one user wish is missing or a prohibited area was touched, the lead question cannot pass (`partly reached` or `not reached`) — no matter how neat the rest of the work looks.
+Before judging the result, write down a short **Wish & Do-Not-Touch List** straight from the user's original messages: (1) every explicit wish, goal, and required outcome; (2) every explicit exclusion, prohibition, or untouched area. Verify the real result item by item against that list. If a user wish is missing, the lead question is at most `partly reached`; if an explicit prohibition or taboo was violated, the lead question is strictly **`not reached`** — no matter how neat the rest of the work looks.
 
 ## Core Method
 
@@ -28,15 +28,20 @@ Check the result with these four questions. Answer every question directly again
 1. **Is the goal reached?** (lead question)
    What was originally wanted, and what is actually there now? What is missing, only partly present, or understood differently?
 2. **How does it work?**
-   Explain in simple words how the result works or takes effect. Where does the flow snag, and what happens if something goes differently than expected?
+   Explain in simple words how the result works or takes effect (and for larger work, whether it is cleanly split into small sequential finish-before-next packages). Where does the flow snag, and what happens if something goes differently than expected?
 3. **Does it go beyond the goal?**
    What was added that nobody asked for? Does it help the goal, get in the way, or belong in a side plan?
 4. **What else is affected?**
    What else changes because of this? Think of everything connected to it: files, pages, content, people, costs, time, and workflows. What of that was not considered?
 
-## What Happens With a Gap
+## What Happens With a Gap (Compact Status Table at the Top)
 
-Start the answer with the result of the lead question: reached, partly reached, not reached, or open. Then list each gap with its place, why it matters, and a concrete suggestion. Do not fix anything yet: offer the corrections and apply them only after the user agrees. After applying them, repeat only the questions they touch, once.
+Keep a short live step checklist while running larger checks. Start the answer **immediately in line 1 with a compact Markdown status table (Variant A — no emoji dots, no color hacks, no HTML)**:
+- German pattern: header `| ERGEBNIS | FEHLER | OFFEN | OK |`, separator `| --- | --- | --- | --- |`, and row `| [STOPP] NICHT ERREICHT | N | N | N |` (or `| [PRÜFEN] TEILWEISE ERREICHT / OFFEN | N | N | N |` / `| [OK] ERREICHT | N | N | N |`).
+- English pattern: header `| RESULT | ISSUES | OPEN | OK |`, separator `| --- | --- | --- | --- |`, and row `| [STOP] NOT MET | N | N | N |` (or `| [CHECK] PARTIALLY MET / OPEN | N | N | N |` / `| [OK] MET | N | N | N |`).
+- Follow with four concise blocks: (1) Must fix (each gap with place, impact, and suggestion), (2) Check / Open (assumptions & risks), (3) Passed (bundled), (4) Side Findings (separate for later).
+
+Do not fix anything yet: offer the corrections and apply them only after the user agrees. After applying them, repeat only the questions they touch, once.
 
 ## Critical Hidden Assumptions
 
@@ -58,6 +63,6 @@ The four questions are a starting point, not a limit. Always include a separate 
 
 ## Optional Read-Only Pass & Model Choice
 
-This skill works quickly in a single chat without requiring multiple agents. If the environment supports read-only subagents and the user asks for an extra pair of eyes, you may optionally invoke `planpass-reader` (always honoring any specific model requested by the user; if a requested model is unavailable, state that honestly beforehand). Give it the original request in the user's words, the result to check, and the exact files or passages to read. Verify its findings against the original before you adopt them.
+This skill works quickly in a single chat without requiring multiple agents. If the environment supports read-only subagents and the user asks for an extra pair of eyes, you may optionally invoke `planpass-reader` (always honoring any specific model requested by the user; if a requested model is unavailable, state that honestly beforehand). Give it the original request in the user's words, the wish-and-do-not-touch list, the result to check, and the exact files or passages to read. Verify its findings against the original before you adopt them.
 
 Do not alter files or publish anything during this check unless the user explicitly asks you to apply the findings afterward.

@@ -1,7 +1,7 @@
 > [!NOTE]
 > **Language / Sprache:** Looking for the German version? Read **[README.de.md](README.de.md)** (Deutsche Fassung) | **[QuellPass Tool Suite (quellpass.eu)](https://quellpass.eu)**
 
-# PlanPass — Clarify Before You Start (QuellPass Tool Suite · v1.1.1)
+# PlanPass — Clarify Before You Start (QuellPass Tool Suite · v1.1.2)
 
 Many projects do not stall during execution, they stall right at the first step. A piece of information is missing, a hidden assumption breaks down in everyday use, or halfway through it turns out that two parts do not fit together. When working with AI, you often notice this only after entire drafts, texts, or files are already sitting on the table.
 
@@ -15,12 +15,12 @@ You launch PlanPass directly in chat — either with a command (`/planpass` or `
 
 Most efforts begin with nothing more than an idea, a task, or scattered notes. For small, clear single-step tasks, PlanPass keeps the path deliberately short: it states the goal, the riskiest assumption, and the next step in a few lines and waits for your go-ahead.
 
-For larger efforts with several steps or open questions, `/planpass` works through four steps in order:
+For larger efforts with several steps or open questions, `/planpass` works through 7 clear steps in order (from gathering & clarifying goals to splitting into packages, pre-flight checking, side findings, and stopping before execution):
 
-1. Gather what exists & capture a Wish/Do-Not-Touch List: What information, files, and sources are already available, what is still missing, and what exactly did the user ask for — and explicitly forbid? If a larger effort still lacks a clear goal or sub-goals, PlanPass reminds you upfront and works them out together through concrete questions.
-2. Surface hidden assumptions: What must be true for the plan to hold? Instead of endless checklists, PlanPass lists only the three to five critical hidden assumptions on which the effort could fail — or fewer when fewer apply.
-3. Clarify in strict order: First, the AI checks the existing material itself. Second, it asks you concrete questions about decisions only a human can make. Only as a third step does it run a brief, targeted lookup via your AI platform's search feature on the web or in accessible sources, if external facts are needed. If no web search is available, the point stays visibly open. Anything still unclear after that stays visible as an open risk in the plan.
-4. Split large requests into small verifiable packages & pre-check without rubber-stamping: On that clarified foundation, the plan takes shape in plain words. Larger multi-part requests are automatically divided into small, sequential work packages (finish and verify one package before touching the next) instead of rushing everything at once. Before showing the plan, PlanPass checks every item directly against your original Wish & Do-Not-Touch List — never merely checking off its own work — and fixes any gaps right away.
+1. **Gather what exists & clarify goals/taboos first (Step 1):** What information, files, and sources are already available, what is still missing, and what exactly did the user ask for — and explicitly forbid? If a larger effort still lacks clear goals, sub-goals, or taboos, PlanPass clarifies them upfront with short concrete questions before moving on.
+2. **Surface 3–5 hidden assumptions (Step 2):** What must be true for the plan to hold? Instead of endless checklists, PlanPass lists only the three to five critical hidden assumptions on which the effort could fail — or fewer when fewer apply.
+3. **Clarify in strict order (Step 3):** First, the AI checks the existing material itself. Second, it asks you concrete questions about decisions only a human can make. Third, it runs a brief, targeted lookup via your AI platform's search feature if external facts are needed. Anything still unclear stays visible as an open risk.
+4. **Build the plan in small packages, run the 4-question check, separate side findings & wait for approval (Steps 4–7):** On that clarified foundation, larger multi-part requests are automatically divided into small, sequential work packages (finish and verify one package before touching the next). PlanPass checks every item directly against your original Wish & Do-Not-Touch List (never rubber-stamping its own work), puts out-of-scope ideas into a separate side plan, starts the reply with a compact status table at the very top, and executes nothing until your explicit go-ahead.
 
 Out-of-scope ideas do not go into the main plan; they move into a separate side plan. As a fixed workflow rule inside the skill, nothing is executed until you give an explicit go-ahead.
 
@@ -35,7 +35,7 @@ This 4-question check answers each core question against the original with a con
 3. Does it go beyond the goal? What crept in that nobody asked for — does it help the goal, get in the way, or belong in a side plan?
 4. What else is affected? Files, pages, content, people, costs, time, and workflows — what has not been accounted for yet?
 
-The reply opens with a clear verdict on the lead question (reached, partly reached, not reached, or open) and suggests concrete fixes for any gaps without changing anything on its own. Here too, the AI checks up to five critical hidden assumptions in the same clarification order and lists important observations outside the four questions separately under Side Findings.
+The reply opens right at line 1 with a compact status table (`[STOP] NOT MET`, `[CHECK] PARTIALLY MET / OPEN`, or `[OK] MET`, without emojis or HTML) followed by four concise blocks and concrete fix suggestions without changing anything on its own. Here too, the AI checks up to five critical hidden assumptions in the same clarification order and lists important observations outside the four questions separately under Side Findings.
 
 Closely related side findings stay right in the report so you can adopt them immediately or at the end. Out-of-scope side findings, in both workflows, go into a standalone side plan: a compact block with short context, concrete references, and clear next steps that you can drop straight into a fresh chat.
 

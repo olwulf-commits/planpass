@@ -1,7 +1,7 @@
 {
   "name": "planpass",
   "displayName": "PlanPass",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "logo": "assets/logo.png",
   "description": "Teil der QuellPass-Werkzeugreihe: Klärt Vorhaben vor dem Start, hält Wunsch- und Verbotsliste im Original-Wortlaut fest, teilt große Pakete selbstständig in kleine prüfbare Teilpakete (Fertig-vor-Weiter), prüft stille Annahmen in fester Reihenfolge, klopft Ergebnisse hart am echten Nutzerauftrag ab und trennt Nebenbefunde sauber in einen Nebenplan.",
   "author": {

@@ -1,7 +1,7 @@
 > [!NOTE]
 > **Sprache / Language:** Dies ist die deutsche Beschreibung. Die englische Fassung steht in **[README.md](README.md)** | **[QuellPass-Werkzeugreihe (quellpass.eu)](https://quellpass.eu)**
 
-# PlanPass — Erst klären, dann loslegen (QuellPass-Werkzeugreihe · v1.1.1)
+# PlanPass — Erst klären, dann loslegen (QuellPass-Werkzeugreihe · v1.1.2)
 
 Viele Vorhaben stocken nicht erst bei der Umsetzung, sondern bereits beim ersten Schritt. Eine Angabe fehlt, eine unausgesprochene Annahme trägt im Alltag nicht, oder mittendrin fällt auf, dass zwei Teile gar nicht zusammenpassen. Wer mit KI arbeitet, merkt das oft erst, wenn bereits ganze Entwürfe, Texte oder Dateien auf dem Tisch liegen.
 
@@ -15,12 +15,12 @@ Du startest PlanPass direkt im Chat — entweder per Befehl (`/planpass` oder `/
 
 Am Anfang steht meist nur eine Idee, eine Aufgabe oder loses Material. Bei kleinen, klaren Einzelaufgaben hält PlanPass den Weg bewusst kurz: Es nennt Ziel, riskanteste Annahme und nächsten Schritt in wenigen Zeilen und wartet auf dein Go.
 
-Bei größeren Vorhaben mit mehreren Schritten oder offenen Fragen arbeitet `/planpass` der Reihe nach:
+Bei größeren Vorhaben mit mehreren Schritten oder offenen Fragen arbeitet `/planpass` 7 klare Schritte der Reihe nach ab (vom Zusammensuchen über Annahmen, Teilpaket-Plan und 4-Fragen-Check bis zum Nebenplan und Stopp vor dem Start):
 
-1. Zusammensuchen & Wunsch-/Verbotsliste festhalten: Was liegt an Informationen, Dateien und Quellen bereits vor, was fehlt noch, und was genau wurde gewünscht — und ausdrücklich verboten? Fehlt bei einem größeren Vorhaben ein klares Ziel oder fehlen Teilziele, erinnert PlanPass vorab daran und erarbeitet sie gemeinsam über gezielte Fragen.
-2. Stille Annahmen aufdecken: Was muss wahr sein, damit der Plan trägt? Statt langer Listen nennt PlanPass nur die drei bis fünf kritischen Annahmen, an denen das Vorhaben scheitern könnte — oder weniger, wenn es weniger sind.
-3. In fester Reihenfolge klären: Zuerst sieht die KI selbst im vorhandenen Material nach. Danach stellt sie dir konkrete Fragen zu Punkten, die nur ein Mensch entscheiden kann. Erst als dritter Schritt sucht sie kurz und gezielt über die Suchfunktion deiner KI-Plattform im Web oder in zugänglichen Quellen, sofern äußere Fakten nötig sind. Fehlt ein Webzugriff, bleibt der Punkt sichtbar offen. Alles, was danach unklar bleibt, steht offen als Risiko im Plan.
-4. Große Pakete in kleine Teilpakete teilen & ohne Selbstbestätigung vorprüfen: Auf diesem geklärten Boden entsteht der Plan in einfachen Worten. Größere Gesamtaufträge werden selbstständig in kleine, nacheinander prüfbare Teilpakete (Fertig-vor-Weiter) zerlegt, statt alles auf einmal durchzuziehen. Bevor du den Plan siehst, prüft PlanPass jeden Punkt hart gegen deine ursprüngliche Wunsch- und Verbotsliste — niemals nur die eigene Arbeit abhakend — und bessert Lücken direkt aus.
+1. **Zusammensuchen & Ziele/Tabus zuerst klären (Schritt 1):** Was liegt an Informationen, Dateien und Quellen bereits vor, was fehlt noch, und was genau wurde gewünscht — und ausdrücklich verboten? Fehlen bei einem größeren Vorhaben klare Ziele, Teilziele oder Tabus, klärt PlanPass sie vorab mit wenigen kurzen Fragen, bevor es weitergeht.
+2. **3–5 stille Annahmen aufdecken (Schritt 2):** Was muss wahr sein, damit der Plan trägt? Statt langer Listen nennt PlanPass nur die drei bis fünf kritischen Annahmen, an denen das Vorhaben scheitern könnte — oder weniger, wenn es weniger sind.
+3. **In fester Reihenfolge klären (Schritt 3):** Zuerst sieht die KI selbst im vorhandenen Material nach. Danach stellt sie dir konkrete Fragen zu Punkten, die nur ein Mensch entscheiden kann. Erst als dritter Schritt sucht sie kurz und gezielt über die Suchfunktion deiner KI-Plattform, sofern äußere Fakten nötig sind. Alles Unklare bleibt sichtbar als Risiko stehen.
+4. **In kleine Teilpakete teilen, gegen Wunsch-/Verbotsliste vorprüfen, Nebenbefunde abtrennen & auf Go warten (Schritte 4–7):** Größere Gesamtaufträge werden selbstständig in kleine, nacheinander prüfbare Teilpakete (Fertig-vor-Weiter) zerlegt. PlanPass prüft jeden Punkt hart gegen deine ursprüngliche Wunsch- und Verbotsliste (keine Selbstbestätigung), trennt themenfremde Ideen in einen Nebenplan ab, beginnt die Antwort ganz oben mit einer kompakten Status-Tabelle und setzt erst nach deinem ausdrücklichen Go etwas um.
 
 Themenfremde Ideen wandern nicht in den Hauptplan, sondern in einen eigenen Nebenplan. Als feste Arbeitsregel im Skill gilt außerdem: Umgesetzt wird erst nach deinem ausdrücklichen Go.
 
@@ -35,7 +35,7 @@ Jede der vier Grundfragen beantwortet der 4-Fragen-Check am Original mit konkret
 3. Geht es darüber hinaus? Was kam ungefragt dazu — hilft es dem Ziel, stört es, oder gehört es in einen Nebenplan?
 4. Was ist betroffen? Dateien, Seiten, Inhalte, Menschen, Kosten, Zeit und Abläufe — was wurde noch nicht bedacht?
 
-Die Antwort beginnt mit dem klaren Urteil zur Oberfrage (erreicht, teilweise erreicht, nicht erreicht oder offen) und schlägt bei Mängeln konkrete Korrekturen vor, ohne eigenmächtig etwas zu ändern. Auch hier prüft die KI bis zu fünf kritische stille Annahmen in derselben Klär-Reihenfolge und listet wichtige Beobachtungen außerhalb der vier Fragen getrennt unter Nebenbefunden auf.
+Die Antwort beginnt sofort in Zeile 1 mit einer kompakten Status-Tabelle (`[STOPP] NICHT ERREICHT`, `[PRÜFEN] TEILWEISE ERREICHT / OFFEN` oder `[OK] ERREICHT`, ohne Emojis oder HTML), gefolgt von vier knappen Blöcken und konkreten Korrekturvorschlägen ohne eigenmächtige Änderungen. Auch hier prüft die KI bis zu fünf kritische stille Annahmen in derselben Klär-Reihenfolge und listet wichtige Beobachtungen außerhalb der vier Fragen getrennt unter Nebenbefunden auf.
 
 Themennahe Nebenbefunde bleiben direkt im Bericht, damit du sie sofort oder am Schluss einbeziehen kannst. In beiden Abläufen landen themenfremde Nebenbefunde dagegen in einem eigenständigen Nebenplan: ein kompakter Textblock mit Kurz-Kontext, Fundstellen und nächsten Schritten, den du direkt in einen frischen Chat übernehmen kannst.
 

@@ -1,7 +1,7 @@
 > [!NOTE]
-> **Sprache / Language:** Dies ist die deutsche Beschreibung. Die englische Fassung steht in **[README.md](README.md)** | **[QuellPass-Werkzeugreihe (quellpass.eu)](https://quellpass.eu)**
+> **Sprache / Language:** Dies ist die deutsche Beschreibung. Die englische Fassung steht in **[README.md](README.md)** | **[QuellPass-Werkzeugreihe](https://olwulf-commits.github.io/)**
 
-# PlanPass — Erst klären, dann loslegen (QuellPass-Werkzeugreihe · v1.1.2)
+# PlanPass — Erst klären, dann loslegen (QuellPass-Werkzeugreihe · v1.1.3)
 
 Viele Vorhaben stocken nicht erst bei der Umsetzung, sondern bereits beim ersten Schritt. Eine Angabe fehlt, eine unausgesprochene Annahme trägt im Alltag nicht, oder mittendrin fällt auf, dass zwei Teile gar nicht zusammenpassen. Wer mit KI arbeitet, merkt das oft erst, wenn bereits ganze Entwürfe, Texte oder Dateien auf dem Tisch liegen.
 
@@ -51,7 +51,7 @@ Zusätzlich gehört der streng lesende Gegenleser `planpass-reader` zum Plugin. 
 
 ## Vier Werkzeuge für verschiedene Phasen (QuellPass-Werkzeugreihe)
 
-PlanPass ist Teil der frei zugänglichen Open-Source-Familie **QuellPass** von Olaf Wulf ([https://quellpass.eu](https://quellpass.eu)), bei der jedes Werkzeug eine eigene Aufgabe übernimmt:
+PlanPass ist Teil der frei zugänglichen Open-Source-Familie **QuellPass** von Olaf Wulf ([https://olwulf-commits.github.io/](https://olwulf-commits.github.io/)), bei der jedes Werkzeug eine eigene Aufgabe übernimmt:
 
 - PlanPass (dieses Repository) klärt Vorhaben vor dem Start und bietet mit `/planpass-check` eine schnelle 4-Fragen-Prüfung für jeden Entwurf.
 - [QuellPass](https://github.com/olwulf-commits/quellpass) übernimmt, sobald harte Fakten, Zahlen oder Studien eine tiefe, unabhängige Originalquellen-Prüfung mit eigener Belegakte brauchen.
@@ -77,4 +77,4 @@ Sobald PlanPass eingerichtet ist, reicht zum Ausprobieren ein normaler Satz im C
 
 ## Datenschutz und Lizenz
 
-PlanPass läuft ohne eigene Server, Datenbank oder Tracking. Eine optionale Websuche in Schritt 3 nutzt ausschließlich deine jeweilige KI-Plattform. Ausführliche Hinweise stehen in [PRIVACY.md](PRIVACY.md) und auf [quellpass.eu](https://quellpass.eu). Das gesamte Repository steht unter der MIT License ([LICENSE](LICENSE)).
+PlanPass läuft ohne eigene Server, Datenbank oder Tracking. Eine optionale Websuche in Schritt 3 nutzt ausschließlich deine jeweilige KI-Plattform. Ausführliche Hinweise stehen in [PRIVACY.md](PRIVACY.md) und unter [https://olwulf-commits.github.io/datenschutz.html](https://olwulf-commits.github.io/datenschutz.html). Das gesamte Repository steht unter der MIT License ([LICENSE](LICENSE)).

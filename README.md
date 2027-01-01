@@ -1,7 +1,7 @@
 > [!NOTE]
-> **Language / Sprache:** Looking for the German version? Read **[README.de.md](README.de.md)** (Deutsche Fassung) | **[QuellPass Tool Suite (quellpass.eu)](https://quellpass.eu)**
+> **Language / Sprache:** Looking for the German version? Read **[README.de.md](README.de.md)** (Deutsche Fassung) | **[QuellPass Tool Suite](https://olwulf-commits.github.io/)**
 
-# PlanPass — Clarify Before You Start (QuellPass Tool Suite · v1.1.2)
+# PlanPass — Clarify Before You Start (QuellPass Tool Suite · v1.1.3)
 
 Many projects do not stall during execution, they stall right at the first step. A piece of information is missing, a hidden assumption breaks down in everyday use, or halfway through it turns out that two parts do not fit together. When working with AI, you often notice this only after entire drafts, texts, or files are already sitting on the table.
 
@@ -51,7 +51,7 @@ The plugin also bundles a strictly read-only reader, `planpass-reader`. It has n
 
 ## Four Tools for Different Stages (QuellPass Tool Suite)
 
-PlanPass belongs to the freely available open-source **QuellPass** tool suite by Olaf Wulf ([https://quellpass.eu](https://quellpass.eu)), in which each tool handles a distinct stage of the workflow:
+PlanPass belongs to the freely available open-source **QuellPass** tool suite by Olaf Wulf ([https://olwulf-commits.github.io/](https://olwulf-commits.github.io/)), in which each tool handles a distinct stage of the workflow:
 
 - PlanPass (this repository) clarifies work before you start and offers a fast 4-question check for any draft.
 - [QuellPass](https://github.com/olwulf-commits/quellpass) takes over whenever hard facts, figures, or studies need deep, independent verification against primary sources with an evidence ledger.
@@ -77,4 +77,4 @@ Once PlanPass is set up, a plain sentence in chat is enough to try it out — fo
 
 ## Privacy and License
 
-PlanPass runs without its own servers, database, or tracking. Any optional web search in step 3 uses your host AI platform exclusively. Full details are available in [PRIVACY.en.md](PRIVACY.en.md) and on [quellpass.eu](https://quellpass.eu). The entire repository is released under the MIT License ([LICENSE](LICENSE)).
+PlanPass runs without its own servers, database, or tracking. Any optional web search in step 3 uses your host AI platform exclusively. Full details are available in [PRIVACY.en.md](PRIVACY.en.md) and at [https://olwulf-commits.github.io/datenschutz.html](https://olwulf-commits.github.io/datenschutz.html). The entire repository is released under the MIT License ([LICENSE](LICENSE)).

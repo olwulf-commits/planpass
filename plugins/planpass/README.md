@@ -14,4 +14,4 @@ Während Planung und Prüfung liest PlanPass nur das übergebene Material (Zugan
 
 ## Datenschutz und Lizenz
 
-Ausführliche Hinweise stehen in der oberen `PRIVACY.md`, `PRIVACY.en.md` und `LICENSE` (MIT License). Weitere Werkzeuge der QuellPass-Reihe findest du unter https://quellpass.eu.
+Ausführliche Hinweise stehen in der oberen `PRIVACY.md`, `PRIVACY.en.md` und `LICENSE` (MIT License). Weitere Werkzeuge der QuellPass-Reihe findest du unter https://olwulf-commits.github.io/.

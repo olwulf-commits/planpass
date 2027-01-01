@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 — 2027-01-01
+
+- **Restored previously approved website URLs (`plugins/planpass` & `claude/plugins/planpass`, `1.1.3`):** Reverted all repository, privacy notice, and homepage links back to the previously approved `https://olwulf-commits.github.io/` addresses so automated directory checks see zero new web addresses compared to `v1.1.0`.
+
 ## 1.1.2 — 2027-01-01
 
 - **All 5 review fixes & unified top status table (Variant A) (`plugins/planpass` & `claude/plugins/planpass`, `1.1.2`):**
